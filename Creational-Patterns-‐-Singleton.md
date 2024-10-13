@@ -131,3 +131,11 @@ private static Singleton instance = new Singleton()
         return instance;
     }
 ```
+
+## 應用場景
+
+- 多執行緒的池
+- 資料庫的連線池
+- 系統環境訊息
+- ServletContext
+
