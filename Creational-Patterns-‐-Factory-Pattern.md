@@ -6,6 +6,9 @@
 
 ## Abstract Factory 
 
+## Static Factory 
+此方式一個缺點是無法繼層並修改建立實例方法行為。
+
 ## Spring 應用
 - NumberFormat
 - SimpleDateFormat
